@@ -2,6 +2,7 @@ import random
 import pygame
 from pygame.locals import *
 
+
 SCREEN_WIDTH = 640
 SCREEN_HEIGHT = 400
 CELL_SIZE = 20
