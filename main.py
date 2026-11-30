@@ -2,7 +2,6 @@ import random
 import pygame
 from pygame.locals import *
 
-# Константы игрового поля
 SCREEN_WIDTH = 640
 SCREEN_HEIGHT = 400
 CELL_SIZE = 20
@@ -10,7 +9,6 @@ GRID_WIDTH = SCREEN_WIDTH // CELL_SIZE
 GRID_HEIGHT = SCREEN_HEIGHT // CELL_SIZE
 FPS = 20
 
-# Направления движения
 UP = (0, -1)
 DOWN = (0, 1)
 LEFT = (-1, 0)
