@@ -18,7 +18,9 @@ SNAKE_COLOR = (0, 255, 0)
 
 SPEED = 20
 
-screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT), 0, 32)
+screen = pygame.display.set_mode(
+    (SCREEN_WIDTH, SCREEN_HEIGHT), 0, 32
+)
 pygame.display.set_caption('Змейка')
 clock = pygame.time.Clock()
 
@@ -90,8 +92,8 @@ class Snake(GameObject):
         head = self.get_head_position()
         x, y = self.direction
         new = (
-            ((head[0] + x * GRID_SIZE) % SCREEN_WIDTH),
-            ((head[1] + y * GRID_SIZE) % SCREEN_HEIGHT),
+            (head[0] + x * GRID_SIZE) % SCREEN_WIDTH,
+            (head[1] + y * GRID_SIZE) % SCREEN_HEIGHT,
         )
         if len(self.positions) > self.length:
             self.last = self.positions[-1]
