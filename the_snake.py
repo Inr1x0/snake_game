@@ -163,6 +163,7 @@ def handle_keys(game_object):
 
 def main():
     """Основной игровой цикл."""
+    pygame.init()
     snake = Snake()
     apple = Apple()
 
